@@ -10,20 +10,16 @@ const POSTER_URL =
 
 const services = [
   {
-    title: "Web Development",
-    desc: "Fast, scalable websites and web apps built to convert visitors into customers.",
-  },
-  {
-    title: "Mobile App Development",
-    desc: "Polished iOS and Android experiences designed for performance and growth.",
+    title: "Mobile / App / Web Development",
+    desc: "We design and build mobile, app, and web experiences that help your business grow.",
   },
   {
     title: "UI/UX Design",
-    desc: "User-centered interfaces that look premium and feel effortless to use.",
+    desc: "Premium interfaces that feel effortless and turn visitors into customers.",
   },
   {
     title: "SEO",
-    desc: "Search strategies that improve visibility and bring qualified traffic.",
+    desc: "Search visibility strategies that bring qualified growth.",
   },
   {
     title: "Social Media Marketing",
@@ -37,7 +33,6 @@ const services = [
 
 export default function DiggitaleSite() {
   const [activeCategory, setActiveCategory] = useState<string | null>(null);
-  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const q = window.matchMedia?.("(prefers-reduced-motion:reduce)");
@@ -59,14 +54,6 @@ export default function DiggitaleSite() {
     };
   }, []);
 
-  useEffect(() => {
-    const onResize = () => {
-      if (window.innerWidth > 900) setMenuOpen(false);
-    };
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
-
   const active = useMemo(
     () => categories.find((c) => c.id === activeCategory) || null,
     [activeCategory]
@@ -77,7 +64,6 @@ export default function DiggitaleSite() {
   );
 
   const scrollToId = (id: string) => {
-    setMenuOpen(false);
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
   };
@@ -85,7 +71,7 @@ export default function DiggitaleSite() {
   return (
     <div className="site">
       <header className="topbar">
-        <a className="brand" href="#home" onClick={(e) => { e.preventDefault(); scrollToId("home"); }}>
+        <a className="brand" href="#home">
           <span className="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 23 17">
               <path d="M8.15 0.9 L4.55 0.9 L0.5 9.3 L4.1 9.3 Z" />
@@ -94,26 +80,35 @@ export default function DiggitaleSite() {
               <path d="M22.6 6.9 L19.0 6.9 L14.05 16.4 L17.65 16.4 Z" />
             </svg>
           </span>
-          <span className="brand-name">DIGGITALE</span>
+          <span id="word" className="brand-name">DIGGITALE</span>
         </a>
 
-        <button
-          className={`burger ${menuOpen ? "open" : ""}`}
-          aria-label="Toggle menu"
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((v) => !v)}
-        >
-          <span />
-          <span />
-          <span />
-        </button>
+        <input className="navtoggle" type="checkbox" id="nav-open" />
+        <label className="scrim" for="nav-open" aria-hidden="true" />
+        <label className="burger" for="nav-open" aria-label="Menu">
+          <svg viewBox="0 0 22 14" aria-hidden="true">
+            <path className="b1" d="M1 1 H21" />
+            <path className="b2" d="M1 7 H21" />
+            <path className="b3" d="M1 13 H21" />
+          </svg>
+        </label>
 
-        <nav className={`nav ${menuOpen ? "open" : ""}`}>
-          <a href="#services" onClick={(e) => { e.preventDefault(); scrollToId("services"); }}>Services</a>
-          <a href="#portfolio" onClick={(e) => { e.preventDefault(); scrollToId("portfolio"); }}>Portfolio</a>
-          <a href="#contact" onClick={(e) => { e.preventDefault(); scrollToId("contact"); }}>Contact</a>
-          <a className="nav-cta" href="mailto:Info@digggitale.com">Let&apos;s Talk</a>
-        </nav>
+        <div className="navpanel">
+          <nav className="menu">
+            <a href="#services"><span id="about">Services</span></a>
+            <a href="#portfolio"><span id="product">Portfolio</span></a>
+            <a href="#contact"><span id="solutions">Contact</span></a>
+          </nav>
+          <a className="login" href="mailto:Info@digggitale.com">
+            <span id="login">Log in / Request access</span>
+            <svg className="navarrow" viewBox="0 0 10 9" aria-hidden="true">
+              <path d="M0 4.5 H9.1 M5.4 0.9 L9.2 4.5 L5.4 8.1" />
+            </svg>
+          </a>
+          <a className="pill" href="mailto:Sale@digggitalw.com">
+            <span id="contact">Contact sales</span>
+          </a>
+        </div>
       </header>
 
       <main>
@@ -127,12 +122,15 @@ export default function DiggitaleSite() {
               <span>That Help Businesses Grow.</span>
             </h1>
             <p className="lead">
-              Diggitale crafts premium web, mobile, and app experiences — backed by UI/UX, SEO, social media,
-              Meta and Google Ads to turn your vision into measurable growth.
+              We offer software services to help your business grow — mobile, app, web, UI/UX, SEO,
+              social media, Meta and Google Ads.
             </p>
             <div className="hero-actions">
-              <a className="btn primary" href="#portfolio" onClick={(e) => { e.preventDefault(); scrollToId("portfolio"); }}>
-                View Our Work
+              <a className="btn primary cta" href="#portfolio" onClick={(e) => { e.preventDefault(); scrollToId("portfolio"); }}>
+                <span id="cta">View Our Work</span>
+                <svg className="cta-arrow" viewBox="0 0 16 11" aria-hidden="true">
+                  <path d="M0 5.5 H14.6 M10.3 1.2 L14.9 5.5 L10.3 9.8"/>
+                </svg>
               </a>
               <a className="btn ghost" href="mailto:Sale@digggitalw.com">Get a Quote</a>
             </div>

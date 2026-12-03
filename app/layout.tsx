@@ -5,15 +5,14 @@ import "./globals.css";
 const sora = Sora({
   subsets: ["latin"],
   weight: "variable",
-  display: "swap",
+  display: "block",
   variable: "--font-sora",
-  axes: ["wght"],
 });
 
 export const metadata: Metadata = {
   title: "Diggitale — Digital Agency for Growth",
   description:
-    "Diggitale helps businesses grow with web, mobile, app development, UI/UX, SEO, social media, Meta and Google Ads.",
+    "Diggitale offers mobile, app, web, UI/UX, SEO, social media, Meta and Google Ads to help businesses grow.",
 };
 
 export const viewport: Viewport = {
