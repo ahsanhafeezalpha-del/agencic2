@@ -95,25 +95,27 @@ export default function DiggitaleSite() {
 
         <div className="navpanel">
           <nav className="menu">
-            <a href="#services"><span id="about">Services</span></a>
-            <a href="#portfolio"><span id="product">Portfolio</span></a>
-            <a href="#contact"><span id="solutions">Contact</span></a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
           </nav>
           <a className="login" href="mailto:Info@digggitale.com">
-            <span id="login">Log in / Request access</span>
+            <span>Log in / Request access</span>
             <svg className="navarrow" viewBox="0 0 10 9" aria-hidden="true">
               <path d="M0 4.5 H9.1 M5.4 0.9 L9.2 4.5 L5.4 8.1" />
             </svg>
           </a>
           <a className="pill" href="mailto:Sale@digggitalw.com">
-            <span id="contact">Contact sales</span>
+            <span>Contact sales</span>
           </a>
         </div>
       </header>
 
       <main>
         <section className="hero" id="home">
-          <video className="art" autoPlay muted loop playsInline preload="auto" aria-hidden="true" poster={POSTER_URL} src={VIDEO_URL} />
+          <video className="art" autoPlay muted loop playsInline preload="auto" aria-hidden="true" poster={POSTER_URL}>
+            <source src={VIDEO_URL} type="video/mp4" />
+          </video>
           <div className="veil" />
           <div className="hero-inner">
             <p className="eyebrow">Digital Agency for Ambitious Brands</p>
