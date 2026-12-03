@@ -105,7 +105,7 @@ export default function DiggitaleSite() {
               <path d="M0 4.5 H9.1 M5.4 0.9 L9.2 4.5 L5.4 8.1" />
             </svg>
           </a>
-          <a className="pill" href="mailto:Sale@digggitalw.com">
+          <a className="pill" href="mailto:Sale@digggitale.com">
             <span>Contact sales</span>
           </a>
         </div>
@@ -134,7 +134,7 @@ export default function DiggitaleSite() {
                   <path d="M0 5.5 H14.6 M10.3 1.2 L14.9 5.5 L10.3 9.8"/>
                 </svg>
               </a>
-              <a className="btn ghost" href="mailto:Sale@digggitalw.com">Get a Quote</a>
+              <a className="btn ghost" href="mailto:Sale@digggitale.com">Get a Quote</a>
             </div>
             <div className="hero-stats">
               <div><strong>Web • App • Mobile</strong><span>End-to-end development</span></div>
@@ -265,7 +265,7 @@ export default function DiggitaleSite() {
               </div>
               <div className="contact-item">
                 <span className="label">Pricing / Sales</span>
-                <a href="mailto:Sale@digggitalw.com">Sale@digggitalw.com</a>
+                <a href="mailto:Sale@digggitale.com">Sale@digggitale.com</a>
               </div>
               <div className="contact-item">
                 <span className="label">Phone</span>
@@ -289,7 +289,7 @@ export default function DiggitaleSite() {
           </div>
           <div className="footer-links">
             <a href="mailto:Info@digggitale.com">Info@digggitale.com</a>
-            <a href="mailto:Sale@digggitalw.com">Sale@digggitalw.com</a>
+            <a href="mailto:Sale@digggitale.com">Sale@digggitale.com</a>
             <a href="tel:+923072793796">+92 307 2793796</a>
           </div>
         </div>

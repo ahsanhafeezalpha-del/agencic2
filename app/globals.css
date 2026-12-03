@@ -94,7 +94,7 @@ img{max-width:100%;display:block}
 .btn.primary.cta{
   position:relative;
   border-radius:999px;
-  padding:1px;
+  padding:14px 24px;
   background:
     linear-gradient(180deg, rgba(6,12,22,0) 45%, rgba(6,12,22,.12) 78%, rgba(6,12,22,.28) 100%),
     linear-gradient(90deg, rgba(255,226,178,.17) 0%, rgba(255,236,208,.07) 22%, rgba(176,206,238,.03) 55%, rgba(150,196,244,.09) 100%),

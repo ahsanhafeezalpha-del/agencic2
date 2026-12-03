@@ -22,7 +22,7 @@ npm start
 
 - **Name**: Diggitale
 - **General inquiries**: Info@digggitale.com
-- **Pricing / sales**: Sale@digggitalw.com
+- **Pricing / sales**: Sale@digggitale.com
 - **Phone**: +92 307 2793796
 
 ## Services

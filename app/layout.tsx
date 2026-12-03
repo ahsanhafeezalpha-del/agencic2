@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "Diggitale — Digital Agency for Growth",
   description:
     "Diggitale offers mobile, app, web, UI/UX, SEO, social media, Meta and Google Ads to help businesses grow.",
+  icons: {
+    icon: "/icon.svg",
+  },
 };
 
 export const viewport: Viewport = {
