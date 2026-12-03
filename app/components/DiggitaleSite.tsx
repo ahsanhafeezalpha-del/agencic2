@@ -84,8 +84,8 @@ export default function DiggitaleSite() {
         </a>
 
         <input className="navtoggle" type="checkbox" id="nav-open" />
-        <label className="scrim" for="nav-open" aria-hidden="true" />
-        <label className="burger" for="nav-open" aria-label="Menu">
+        <label className="scrim" htmlFor="nav-open" aria-hidden="true" />
+        <label className="burger" htmlFor="nav-open" aria-label="Menu">
           <svg viewBox="0 0 22 14" aria-hidden="true">
             <path className="b1" d="M1 1 H21" />
             <path className="b2" d="M1 7 H21" />
